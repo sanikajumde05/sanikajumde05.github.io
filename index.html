@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sanika Jumde, portfolio</title>
+<meta name="claude:search" content="A one-page portfolio for Sanika Jumde, a computer science engineering student. It shows projects, experience, skills and certificates, with a clickable NLP pipeline example. Clean editorial layout with an orange accent.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f8fb;--ink:#14213d;--mute:#526079;--line:#d5dce8;--accent:#e8730c;--panel:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1729;--ink:#eaf0fb;--mute:#a3b0c9;--line:#2a3654;--accent:#ff9a3d;--panel:#17223b}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1729;--ink:#eaf0fb;--mute:#a3b0c9;--line:#2a3654;--accent:#ff9a3d;--panel:#17223b}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Bricolage Grotesque',system-ui,sans-serif}
+main{max-width:860px;margin:auto;padding:24px 20px 56px}
+nav{display:flex;flex-wrap:wrap;gap:20px}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:4px}
+h1{font-size:clamp(3rem,11vw,6rem);line-height:.95;margin:56px 0 16px;letter-spacing:-.03em}
+h2{font-size:1.7rem;margin:64px 0 16px;border-top:3px solid var(--ink);padding-top:12px}
+h3{margin:0;font-size:1.2rem}
+p{margin:8px 0;max-width:64ch}
+.mute{color:var(--mute)}
+article{padding:18px 0;border-bottom:1px solid var(--line)}
+.demo{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;margin-top:16px}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button{font:inherit;font-size:.9rem;background:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:6px 14px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#out{min-height:3.2em;border-left:4px solid var(--accent);padding-left:12px}
+dl{display:grid;grid-template-columns:minmax(110px,180px) 1fr;gap:8px 16px}
+dt{font-weight:700}dd{margin:0}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<h1>Sanika<br>Jumde</h1>
+<p style="font-size:1.3rem">I build AI and data applications, from multilingual NLP to computer vision.</p>
+<p class="mute">B.Tech in Computer Science Engineering, Symbiosis Institute of Technology, Nagpur (2023–2027). Looking to contribute in data-driven and software development roles.</p>
+
+<h2 id="projects">Projects</h2>
+<article>
+<h3>Multilingual citizen grievance redressal</h3>
+<p>A six-stage agentic NLP pipeline, plus a citizen portal and analytics dashboard with automatic department routing, case tracking and status updates.</p>
+<p class="mute">Python, FastAPI, Transformers, SQLite, Streamlit, Plotly</p>
+<div class="demo">
+<p><strong>Follow one complaint through the pipeline</strong> (illustrative example)</p>
+<p lang="hi">“हमारे इलाके में तीन दिन से पानी नहीं आ रहा है।”</p>
+<div class="steps" id="steps"></div>
+<p id="out" aria-live="polite"></p>
+</div>
+</article>
+<article>
+<h3>Early detection of dental caries</h3>
+<p>A YOLOv8 object detector for early caries in intraoral images, using transfer learning and evaluated on mAP, precision and recall, with a web interface for real-time diagnostic support. <strong>Patent published.</strong></p>
+<p class="mute">Python, YOLOv8</p>
+</article>
+<article>
+<h3>Real-time food freshness index</h3>
+<p>An AIoT system combining vision models with MQ4 methane gas sensing to classify freshness and raise spoilage alerts.</p>
+<p class="mute">Python, PyTorch, YOLOv8, MobileNetV2, Arduino UNO</p>
+</article>
+
+<h2 id="experience">Experience</h2>
+<article><h3>Software Testing Intern, ARSoft Consulting</h3><p class="mute">June 2026</p><p>Manually tested modules of the VidyaWise EdTech platform, including role-based access. Reported defects in Jira and ran regression tests to verify fixes.</p></article>
+<article><h3>Frontend Development Intern, NormaTechAI</h3><p class="mute">July 2025</p><p>Contributed to an enterprise compliance analytics dashboard in HTML, CSS and JavaScript, and designed an FAQ chatbot interface.</p></article>
+<article><h3>Leadership and community</h3><p>Event Manager, IEEE Student Club: organised the SitInnovate 24-hour hackathon, Tech Escape and an HTML 101 workshop.</p><p>Volunteer at ICSIT 2025, an international conference.</p><p>Vice-Captain of the SIT Nagpur futsal team.</p></article>
+
+<h2 id="skills">Skills</h2>
+<dl>
+<dt>Programming</dt><dd>Python, Java, C, JavaScript, SQL</dd>
+<dt>AI and ML</dt><dd>Machine learning, deep learning, NLP, computer vision, PyTorch, Transformers, YOLOv8</dd>
+<dt>Web and APIs</dt><dd>HTML, CSS, FastAPI, Streamlit, REST APIs</dd>
+<dt>Data analytics</dt><dd>Power BI, Excel, Plotly, SQLite, SSMS, SSIS</dd>
+<dt>Platforms and tools</dt><dd>AWS fundamentals, ServiceNow, GitHub, Jira, Jupyter, manual and regression testing</dd>
+<dt>Core concepts</dt><dd>DSA, OOP, DBMS, computer networks, prompt engineering</dd>
+</dl>
+
+<h2>Certificates</h2>
+<p>ServiceNow Certified System Administrator (CSA)<br>ServiceNow Certified Application Developer (CAD)<br>AWS Academy Graduate, Cloud Foundation<br>Frontend for Java Full Stack Development, Coursera<br>Database and SQL, Infosys Springboard<br>Java Programming Fundamentals, Infosys Springboard<br>Prompt Engineering for Everyone, IBM SkillsBuild</p>
+
+<h2 id="contact">Contact</h2>
+<p><a href="mailto:sanikajumde545@gmail.com">sanikajumde545@gmail.com</a></p>
+<p><a href="https://www.linkedin.com/in/sanika-jumde-5baa6528a/" target="_blank" rel="noopener">LinkedIn</a></p>
+<p><a href="https://github.com/sanikajumde05" target="_blank" rel="noopener">GitHub</a></p>
+</main>
+<script>
+const s=[["Language detection","The complaint is identified as Hindi."],["Translation","“There has been no water in our area for three days.”"],["Classification","Category: water supply, routed to the water department."],["Entity recognition","Duration: three days. Location: “our area”, so an exact address is still needed."],["Priority scoring","High: an essential service has been down for several days."],["Sentiment analysis","Negative: the citizen is frustrated."]];
+const box=document.getElementById('steps'),out=document.getElementById('out');
+s.forEach(([n,t],i)=>{const b=document.createElement('button');b.type='button';b.textContent=n;b.onclick=()=>{[...box.children].forEach(c=>c.setAttribute('aria-pressed',c===b));out.textContent=t};box.appendChild(b);if(!i)b.click()});
+</script>
+</body>
+</html>
